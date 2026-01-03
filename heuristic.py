@@ -1,5 +1,8 @@
 import math
 import random
+import time
+
+from lib import generate_instance
 
 def simulated_annealing(weights, values, W, t_max=100, t_min=0.1, alpha=0.95, iters=100):
     n = len(weights)
@@ -33,9 +36,12 @@ def simulated_annealing(weights, values, W, t_max=100, t_min=0.1, alpha=0.95, it
     return best_val, best_sol
 
 if __name__ == "__main__":
-    weights = [2, 3, 4, 5]
-    values = [3, 4, 5, 6]
-    W = 5
-    best_val, best_sol,  = simulated_annealing(weights, values, W)
-    print("Best solution:", best_sol)
-    print("Best value:", best_val)
+    weights, values, capacity = generate_instance(1894, seed=42)
+
+    print("Heuristic (Simulated Annealing) started...", flush=True)
+    start = time.perf_counter()
+    best_val, best_sol = simulated_annealing(weights, values, capacity)
+    t_h = time.perf_counter() - start
+    
+    print(f"Heuristic finished in {t_h:.3f} s", flush=True)
+    

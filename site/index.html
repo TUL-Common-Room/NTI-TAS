@@ -1,0 +1,618 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A new project generated from the default template project.">
+      
+      
+        <meta name="author" content="Kevin Daněk">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.0.15">
+    
+    
+      
+        <title>Problém 0/1 batohu - Documentation</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="assets/stylesheets/modern/main.f1b6466b.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="assets/stylesheets/modern/palette.dfe2e883.min.css">
+      
+      
+  
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+  
+  <style>:root{}</style>
+
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,a=__md_scope)=>JSON.parse(t.getItem(a.pathname+"."+e)),__md_set=(e,t,a=localStorage,_=__md_scope)=>{try{a.setItem(_.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#problem-01-batohu" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="" title="Documentation" class="md-header__button md-logo" aria-label="Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Problém 0/1 batohu
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="" title="Documentation" class="md-nav__button md-logo" aria-label="Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+
+    </a>
+    Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+    Problém 0/1 batohu
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="" class="md-nav__link md-nav__link--active">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+    Problém 0/1 batohu
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#brute-force-reseni" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Brute-force řešení
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Brute-force řešení">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#limit-dat-do-jedne-hodiny" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limit dat do jedné hodiny
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#heuristicke-reseni" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Heuristické řešení
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Heuristické řešení">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#limit-dat-do-jedne-hodiny_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limit dat do jedné hodiny
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#porovnani-obou-reseni" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Porovnání obou řešení
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#brute-force-reseni" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Brute-force řešení
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Brute-force řešení">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#limit-dat-do-jedne-hodiny" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limit dat do jedné hodiny
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#heuristicke-reseni" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Heuristické řešení
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Heuristické řešení">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#limit-dat-do-jedne-hodiny_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limit dat do jedné hodiny
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#porovnani-obou-reseni" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Porovnání obou řešení
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+<h1 id="problem-01-batohu">Problém 0/1 batohu</h1>
+<p><strong>Formulace problému:</strong> V 0/1 batohu máme <span class="arithmatex">\(n\)</span> položek s váhami <span class="arithmatex">\(w_i\)</span> a hodnotami <span class="arithmatex">\(v_i\)</span> a kapacitu batohu <span class="arithmatex">\(W\)</span>. Cílem je vybrat podmnožinu položek tak, aby součet vah nepřekročil <span class="arithmatex">\(W\)</span> a součet hodnot byl co největší.</p>
+<h2 id="brute-force-reseni">Brute-force řešení</h2>
+<p>Algoritmus postupně prochází všechny podmnožiny položek, sčítá váhy a hodnoty zvolených položek a udržuje nejlepší řešení. Každá položka v podmnožině buďto je, nebo není (reprezentováno stavem 0 nebo 1). Algoritmus musí tedy projít <span class="arithmatex">\(2^n\)</span> variací s opakováním reprezentující podmnožiny a přítomnost předmětů v nich. Pro každou podmnožinu se následně projdou všechny předměty a pokud v ní jsou, tak se přidají jejich váhy a hodnoty do součtu. Celková asymptotická složisto algoritmu hrubé síly je exponenciální: <span class="arithmatex">\(O(n) = 2^n\)</span>.</p>
+<p><img alt="alt" src="Figure_1.png" /></p>
+<h3 id="limit-dat-do-jedne-hodiny">Limit dat do jedné hodiny</h3>
+<p>Pokud víme, že algoritmická složitost metody hrubé síly je exponenciální, a máme naměřená některá data, můžeme spočítat, kolik dat je schopný počítač pojmout, než algoritmus překročí práh doby vykonávání. Pro <span class="arithmatex">\(n=27\)</span> trval algoritmus <span class="arithmatex">\(483.76\)</span> sekundy. Roli v tomto výpočtu bude hrát i rychlost počítače, kterou označíme koeficientem <span class="arithmatex">\(c\)</span>.</p>
+<div class="arithmatex">\[\begin{aligned}
+T(n) &amp;= c \cdot 2^n \\
+483.76 &amp;= c \cdot 2^n \\
+c &amp;= \frac{483.76}{c} \\
+c &amp;\approx 3.6 \cdot 10^{-6}
+\end{aligned}\]</div>
+<p>Nyní máme konstantu reprezentující rychlost počítače. Sestavme tedy nerovnici, která omezí funkci časové složitosti <span class="arithmatex">\(T(n)\)</span> na <span class="arithmatex">\(3600\)</span> sekund.</p>
+<div class="arithmatex">\[\begin{aligned}
+T(n) &amp;\le 3600 \\
+c \cdot 2^n &amp;\le 3600 \\
+3.6 \cdot 10^{-6} \cdot 2^n &amp;\le 3600 \\
+2^n &amp;\le \frac{3.6 \cdot 10^3}{3.6 \cdot 10^{-6}} \\
+\log_{2}{\left(2^n\right)} &amp;\le \log_{2}{\left(\frac{3.6 \cdot 10^3}{3.6 \cdot 10^{-6}}\right)} \\
+n \cdot \log_{2}{\left(2\right)} &amp;\le \log_{2}{\left(\frac{10^3}{10^{-6}}\right)} \\
+n \cdot 1 &amp;\le \log_{2}{\left(10^3 \cdot 10^{6}\right)} \\
+n &amp;\le \log_{2}{\left(10^9\right)} \\
+n &amp;\le 9 \cdot \log_{2}{\left(5 \cdot 2\right)} \\
+n &amp;\le 9 \cdot \left(\log_{2}{\left(5\right)} + 1\right) \\
+n &amp;\approx 29.897
+\end{aligned}\]</div>
+<p>Algoritmus hrubé síly tedy do hodiny vyřeší <span class="arithmatex">\(n=29\)</span></p>
+<h2 id="heuristicke-reseni">Heuristické řešení</h2>
+<p>Heuristické řešení je založené na algoritmu simulovaného žíhání. Ta funguje tak, že pracuje s řešením, které považuje za dostatečně dobré. Následně v něm udělá menší změnu a ověří, jestli tato změna vedla k lepšímu výsledku. Pokud ano, změnu přijme, jinak se vyhodnotí, jestli by algoritmus neměl přijmout i špatné řešení. To slouží jako escape mechanismus, protože lokální maximum nemusí být nutně maximum globální. Volba špatného řešení je závislá na parametru <span class="arithmatex">\(T\)</span>. Asymptotická složitost algoritmu roste lineárně, protože před samotným vyhodnocováním algoritmus vytváří náhodně seřazené pole prvků o velikosti <span class="arithmatex">\(n\)</span> pro vytvoření prvního řešení problému: <span class="arithmatex">\(O(n) = n\)</span></p>
+<p><img alt="alt" src="Figure_2.png" /></p>
+<h3 id="limit-dat-do-jedne-hodiny_1">Limit dat do jedné hodiny</h3>
+<p>Podobně jako u algoritmu hrubé síly, i zde byla stanova konstanta rychlosti počítače na <span class="arithmatex">\(c=0.00263875\)</span>. Přenost tohoto čísla dramaticky určuje přenost odhadu, protože v tomto případě je odhad velmi zatížen aproximační chybou a nezapočtení rozptylu jednotlivých časů do výsledku odhadu (občas algoritmus trochu dřív, občas později). V každé konfiguraci je ale algoritmus schopný do hodiny zpracovat vstup zhruba <span class="arithmatex">\(n \approx 1\ 360\ 000\)</span>. </p>
+<h2 id="porovnani-obou-reseni">Porovnání obou řešení</h2>
+<p>Pro malá <span class="arithmatex">\(n\)</span> dává metoda hrubé síly optimální řešení rychle. Od dvaceti předmětů výše se v této konfiguraci začne projevovat exponenciální složitost a doba na výpočet optimálního řešení začne být neudržitelná. Heuristická metoda sice obětuje optimálnost řešení, ovšem za výraznou časovou úsporu.</p>
+<p><img alt="alt" src="Figure_3.png" /></p>
+<p>Metoda hrubé síly dokáže do hodiny zpracovat vstup <span class="arithmatex">\(n = 29\)</span>, zatímco heuristika až <span class="arithmatex">\(n \approx 1\ 360\ 000\)</span>. Hrubá síla najde sice to skutečně optimální řešení, je ovšem otázkou, zda hledáme to nejlepší řešení, nebo jenom řešení, které je pro nás <em>dost</em> dobré. Obzvlášťě, pokud se podíváme na časovou úsporu, kterou nám nedodržení striktní optimality přinese. </p>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 The authors
+
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      <script id="__config" type="application/json">{"annotate":null,"base":".","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.sections","navigation.top","navigation.tracking","search.highlight"],"search":"assets/javascripts/workers/search.e2d2d235.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.00c35305.min.js"></script>
+      
+        <script src="javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
